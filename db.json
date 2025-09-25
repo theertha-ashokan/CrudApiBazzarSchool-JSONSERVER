@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "name": "Ruler",
+      "price": 59,
+      "id": "022c"
+    },
+    {
+      "id": "6772",
+      "name": "Eraser",
+      "price": 30
+    },
+    {
+      "id": "bf27",
+      "name": "Marker",
+      "price": 50
+    }
+  ]
+}
